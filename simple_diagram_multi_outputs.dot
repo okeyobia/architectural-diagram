@@ -1,0 +1,34 @@
+digraph "Simple Diagram Multi outputs" {
+	graph [bb="0,0,211.75,160.55",
+		fontcolor="#2D3436",
+		fontname="Sans-Serif",
+		fontsize=15,
+		label="Simple Diagram Multi outputs",
+		lheight=0.22,
+		lp="105.88,11.875",
+		lwidth=2.72,
+		nodesep=0.60,
+		pad=2.0,
+		rankdir=LR,
+		ranksep=0.75,
+		splines=ortho
+	];
+	node [fixedsize=true,
+		fontcolor="#2D3436",
+		fontname="Sans-Serif",
+		fontsize=13,
+		height=1.4,
+		imagescale=true,
+		label="\N",
+		labelloc=b,
+		shape=box,
+		style=rounded,
+		width=1.4
+	];
+	edge [color="#7B8894"];
+	"94c964fd57b640228ffb5d0461883d2c"	[height=1.9,
+		image="/Volumes/Crucial1TB/dev/tools/archi-diagram/.venv/lib/python3.12/site-packages/resources/aws/compute/ec2.png",
+		label="Web Server",
+		pos="105.88,92.15",
+		shape=none];
+}
